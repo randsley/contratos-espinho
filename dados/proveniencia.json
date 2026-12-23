@@ -1,0 +1,21 @@
+{
+ "fonte": "IMPIC, Portal BASE, via dados.gov.pt",
+ "conjunto": "https://dados.gov.pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026",
+ "ficheiro": "contratos2026.xlsx",
+ "codigo": "adjudicante NIF 501158740 (Municipio de Espinho)",
+ "periodo": [
+  "2026-01-07",
+  "2026-12-04"
+ ],
+ "extraido": "2026-12-22",
+ "licenca": "other-pd: Outra (Dominio Publico), como indicado em dados.gov.pt",
+ "ultima_leitura_base": "2026-12-17",
+ "ids_lidos_no_base": [
+  "16088152",
+  "16102713",
+  "16102797",
+  "16113304",
+  "16121189",
+  "16123763"
+ ]
+}

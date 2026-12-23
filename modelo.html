@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contratos do Município de Espinho</title>
+<meta name="description" content="Contratos públicos do Município de Espinho, com valores, procedimentos e adjudicatários. Página não oficial, feita com dados abertos do IMPIC.">
+<style>@font-face{font-family:Archivo;font-weight:400 800;font-display:swap;src:url(fonts/archivo-latin.woff2) format('woff2')}</style>
+<style>
+/* bento.css do skill bento-box-design */
+/* Shared by every mode. Needs theme variables (scripts/bento.py theme NAME) and, on .bento,
+   --cols, --areas and --areas-md (scripts/bento.py layout NAME). Each card sets --a: its area.
+   Breakpoints follow the grid's own width, so it also works inside a sidebar or a split pane. */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 var(--font-body)}
+.bento-wrap{container-type:inline-size;width:100%;max-width:var(--max,1200px);margin-inline:auto}
+.bento{display:grid;gap:var(--gap,12px);grid-template-columns:minmax(0,1fr)}
+.card{
+  --card-bg:var(--surface);--card-ink:var(--text);--card-muted:var(--text-muted);
+  container-type:inline-size;position:relative;overflow:hidden;min-width:0;
+  display:flex;flex-direction:column;justify-content:space-between;gap:1rem;
+  padding:var(--pad,1.5rem);border-radius:var(--radius,18px);
+  background:var(--card-bg);color:var(--card-ink);text-decoration:none;text-align:start
+}
+.card[data-tone=raised]{--card-bg:var(--surface-2)}
+.card[data-tone=accent1]{--card-bg:var(--accent-1);--card-ink:var(--on-accent-1);--card-muted:var(--on-accent-1)}
+.card[data-tone=accent2]{--card-bg:var(--accent-2);--card-ink:var(--on-accent-2);--card-muted:var(--on-accent-2)}
+.card[data-media]{padding:0;min-height:220px}
+.card[data-media]>img,.card[data-media]>video,.card[data-media]>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card :where(h1,h2,h3,p,figure,ul,dl,dd){margin:0}
+/* Type scales with the CARD, not the window. cqi = 1% of the card's inner width. */
+.card .display{font:var(--display-weight,800) clamp(2rem,11cqi,5rem)/1.02 var(--font-display);letter-spacing:-.02em;text-wrap:balance}
+.card .title{font:var(--display-weight,800) clamp(1.25rem,8cqi,2rem)/1.12 var(--font-display);text-wrap:balance}
+.card .stat{font:var(--display-weight,800) clamp(2.25rem,24cqi,5rem)/1 var(--font-display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.card .label,.card .body{color:var(--card-muted)}
+.card .label{font-size:.9375rem}
+.card .body{max-width:46ch}
+.card .title+.body{margin-top:.5rem}
+/* A chart or picture that takes the spare height. Stacked on a phone there is none to take, so it
+   needs a min-height; :where() lets the page set its own. */
+:where(.card .fill){flex:1;min-height:140px}
+/* Only cards that DO something react to the pointer. */
+a.card,button.card{border:0;font:inherit;cursor:pointer;transition:transform .2s,filter .2s}
+a.card:hover,button.card:hover{transform:translateY(-3px);filter:brightness(1.06)}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+@container (min-width:560px){
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:var(--areas-md);grid-auto-rows:minmax(var(--row-md,160px),auto)}
+  .card{grid-area:var(--a)}
+}
+@container (min-width:880px){
+  .bento{grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-areas:var(--areas);grid-auto-rows:minmax(var(--row,190px),auto)}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0f5f85,#061d29);--on:light-dark(#fff,#e8f2f5);--card:light-dark(#fff,#0d2f3f);--ink:light-dark(#0b2836,#e8f2f5);--mut:light-dark(#4d6470,#a3bcc7);--line:light-dark(#d8e2e7,#24495a);
+--cp:light-dark(#1f6fb2,#2875cc);--aq:light-dark(#12a08a,#0f9a80);--ad:light-dark(#c9402a,#d14a35);--pv:light-dark(#d99a00,#ba9300);--sun:light-dark(#ffd23f,#f2c53a);--bar:light-dark(#5b93aa,#6aa3ba);--surface:var(--card);--surface-2:light-dark(#d5ecf3,#164a5e);--text:var(--ink);--text-muted:var(--mut);--accent-1:var(--sun);--on-accent-1:#2b2100;--font-body:Archivo,"Segoe UI",sans-serif;--font-display:var(--font-body)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Segoe UI",sans-serif;overflow-x:clip}
+main{padding:16px}.bento{--pad:20px;--row:0px;--row-md:0px}.card{justify-content:flex-start;gap:0}
+h1{font-size:clamp(30px,3.6vw,46px);line-height:1.05;font-weight:750;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:20px;line-height:1.2;font-weight:700;margin:0 0 4px;text-wrap:balance}
+p{margin:0}.mut{color:var(--mut);font-size:14px}
+.big{font-size:clamp(44px,4.4vw,56px);font-weight:800;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.card.hero{gap:12px}
+#map{position:relative;flex:1;min-height:400px}
+.t{position:absolute;border-radius:4px;overflow:hidden;color:#fff;padding:8px 10px;font-size:14px;line-height:1.2}
+.t:hover{outline:3px solid var(--ink);z-index:1}.t b{display:block;white-space:nowrap;font-size:1.5em;line-height:1.1;margin-bottom:3px}
+.t span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.cp{background:var(--cp)}.aq{background:var(--aq)}.ad{background:var(--ad)}.pv{background:var(--pv)}.t.aq,.t.pv{color:#06222d}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.card.kpi{justify-content:space-between;gap:16px}
+#cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;flex:1;min-height:230px;margin-top:14px}
+.col{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px}
+.col .s{display:flex;flex-direction:column;justify-content:flex-end;gap:2px;height:240px}.col .s i{display:block;flex:none}.col .s i:first-of-type{border-radius:4px 4px 0 0}
+.g{background:var(--ink)}.r{background:var(--bar)}
+.col em{font-style:normal;color:var(--mut);border-top:1px solid var(--line);padding-top:4px}
+.bars{display:grid;flex:1;align-content:space-between;gap:11px;margin-top:14px}
+.b{font-size:14px;line-height:1.3}.b div{display:flex;justify-content:space-between;gap:12px}.b div span:last-child{flex:none;white-space:nowrap;font-weight:650}
+.b i{display:block;height:9px;border-radius:0 4px 4px 0;margin-top:4px;min-width:2px}
+.duo{display:grid;gap:14px;margin-top:14px}.duo h3{font-size:15px;margin:0 0 4px}.duo .b2{display:grid;grid-template-columns:72px 1fr;align-items:center;font-size:13px;gap:2px 8px}
+.duo .b2 div{display:flex;align-items:center;gap:8px;white-space:nowrap}.duo .b2 i{height:9px;border-radius:0 4px 4px 0;flex:none;min-width:2px}
+.natal ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px;display:grid;gap:10px}.natal li b{display:block;font-size:17px}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.f label{font-size:13px;color:var(--mut);flex:1 1 180px;display:grid;gap:3px}
+input,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--mut);border-radius:10px;min-height:44px;padding:0 12px;width:100%}
+button{width:auto;align-self:center;margin-top:14px;font-weight:650;cursor:pointer}:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:14px}th{text-align:left;font-size:13px;color:var(--mut);font-weight:600}
+th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+td:nth-child(1),td:nth-child(5){white-space:nowrap}th:nth-child(5),td:nth-child(5){text-align:right}td:nth-child(5){font-weight:650;font-variant-numeric:tabular-nums}
+td i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}a{color:inherit;text-underline-offset:3px}
+.nota{color:var(--on);max-width:1200px;margin:auto;padding:16px 4px;display:grid;gap:6px;font-size:14px}.nota p{max-width:100ch}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#06222d;color:#fff;border:1px solid #6f93a3;border-radius:10px;padding:9px 12px;font-size:14px;line-height:1.35;max-width:300px;white-space:pre-line}
+@media(max-width:600px){main{padding:10px}.bento{--pad:16px;--gap:10px}#map{min-height:460px}#cols{gap:3px}.col{font-size:13px;letter-spacing:-.03em}
+.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0;text-align:left!important}}
+</style></head><body><main><div class="bento-wrap"><div class="bento" style="--cols:12;--areas:'map map map map map map map map map tot tot tot' 'map map map map map map map map map med med med' 'mes mes mes mes mes mes mes proc proc proc proc proc' 'adj adj adj adj adj tipo tipo tipo tipo natal natal natal' 'tab tab tab tab tab tab tab tab tab tab tab tab';--areas-md:'map map' 'tot med' 'mes mes' 'proc proc' 'adj adj' 'tipo natal' 'tab tab'">
+<article class="card hero" style="--a:map"><h1 id="tit"></h1><p class="mut">Página não oficial, com dados abertos do Portal BASE. Cada retângulo é um contrato e a área é o seu valor. A cor indica o procedimento.</p><div class="key" id="key"></div><div id="map" role="img" aria-label="Mapa de áreas dos contratos por valor; os mesmos dados estão na tabela no fim da página"></div></article>
+<article class="card kpi" data-tone="accent1" style="--a:tot"><h2>Valor total contratado</h2><div><div class="big" id="tot"></div><p id="tot2"></p></div></article>
+<article class="card kpi" style="--a:med"><h2>Metade dos contratos fica abaixo de</h2><div><div class="big" id="med"></div><p id="med2"></p></div></article>
+<article class="card" style="--a:mes"><h2 id="mt"></h2><p class="mut">Milhões de euros, por mês de publicação</p><div class="key" style="margin-top:8px"><span><i class="g"></i>Contratos acima de 1 M€</span><span><i class="r"></i>Restantes</span></div><div id="cols"></div></article>
+<article class="card" style="--a:proc"><h2 id="pt"></h2><p class="mut">Peso de cada procedimento no número de contratos e no valor</p><div class="duo" id="duo"></div></article>
+<article class="card" style="--a:adj"><h2 id="at"></h2><p class="mut">Os oito adjudicatários com maior valor</p><div class="bars" id="adj"></div></article>
+<article class="card" style="--a:tipo"><h2>Valor por tipo de contrato</h2><p class="mut">Alguns contratos juntam dois tipos</p><div class="bars" id="tipo"></div></article>
+<article class="card natal" data-tone="raised" style="--a:natal"><h2>Natal</h2><p class="mut">Contratos com «Natal» no objeto</p><div class="big" id="nv" style="font-size:44px;margin-top:12px"></div><ul id="nl"></ul></article>
+<article class="card" style="--a:tab"><h2>Todos os contratos</h2><div class="f"><label>Procurar objeto, adjudicatário ou ID<input id="procurar" type="search"></label><label>Procedimento<select id="filtro"><option value="">Todos</option></select></label><label>Ordenar por<select id="ordem"><option value="v">Maior valor</option><option value="d">Mais recente</option></select></label></div><p class="mut" id="res" aria-live="polite"></p>
+<table class="stack"><thead><tr><th>Publicação<th>Objeto<th>Adjudicatário<th>Procedimento<th>Valor</tr></thead><tbody id="tb"></tbody></table><button id="mais">Mostrar todos</button></article>
+</div></div><footer class="nota"><p><strong>Página não oficial.</strong> Não pertence à Câmara Municipal de Espinho nem ao IMPIC e não substitui o Portal BASE. Correções: <a href="mailto:nigel.randsley@protonmail.com">nigel.randsley@protonmail.com</a>.</p><p id="cob"></p><p id="src"></p></footer>
+</main><div id="tip" hidden></div>
+<script>{
+const D=/*DADOS*/;
+const R=D.r,$=i=>document.getElementById(i),sum=a=>a.reduce((s,x)=>s+x.v,0),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const N={cp:'Concurso público',aq:'Acordo-quadro',ad:'Ajuste direto',pv:'Consulta prévia'};
+const nf=(n,d=0)=>n.toLocaleString('pt-PT',{minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:'always'}),eur=(n,d=0)=>nf(n,d)+' €';
+const M=n=>n>=1e6?nf(n/1e6,2)+' M€':nf(n/1e3)+' mil €',pc=x=>nf(x*100)+'%';
+const dt=s=>{const[y,m,d]=s.split('-');return d+'/'+m+'/'+y},ml=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const T=sum(R),V=[...R].sort((a,b)=>b.v-a.v),group=k=>{const m={};for(const r of R)(m[r[k]]??=[]).push(r);return Object.entries(m).map(([n,l])=>({n,l,v:sum(l)})).sort((a,b)=>b.v-a.v)};
+const W=['','Um','Dois','Três','Quatro','Cinco','Seis','Sete','Oito','Nove','Dez'];
+let n=0,ac=0;while(ac<T/2)ac+=V[n++].v;
+$('tit').textContent=n===1?`Um contrato vale metade do que Espinho contratou em ${D.ano}`:`${W[n]||n} contratos valem metade do que Espinho contratou em ${D.ano}`;
+$('key').innerHTML=Object.entries(N).map(([k,v])=>`<span><i class="${k}"></i>${v}</span>`).join('');
+$('tot').textContent=M(T);$('tot2').textContent=`em ${R.length} contratos, com ${new Set(R.map(r=>r.a)).size} adjudicatários`;
+const h=V.length/2,med=V.length%2?V[h-.5].v:(V[h-1].v+V[h].v)/2;$('med').textContent=M(med);
+const pq=R.filter(r=>r.v<20000);$('med2').textContent=`${pq.length} contratos não chegam a 20 mil € e somam ${pc(sum(pq)/T)} do valor`;
+// mapa de áreas (squarified)
+const tip=r=>`${eur(r.v,2)}\n${r.o}\n${r.a}\n${N[r.p]}, ${dt(r.d)}`;
+function draw(){const el=$('map'),w=el.clientWidth,H=el.clientHeight;if(!w||!H)return;const f=w*H/T;let x=0,y=0,cw=w,ch=H,i=0,out='';
+ const worst=(s,a,b,L)=>Math.max(L*L*a/(s*s),s*s/(L*L*b));
+ while(i<V.length){const L=Math.min(cw,ch);let j=i,s=0,best=Infinity;
+  while(j<V.length){const a=V[j].v*f,q=worst(s+a,V[i].v*f,a,L);if(q>best)break;best=q;s+=a;j++}
+  const th=s/L;let o=0;for(;i<j;i++){const len=V[i].v*f/th,[X,Y,A,B]=cw>=ch?[x,y+o,th,len]:[x+o,y,len,th];o+=len;
+   const big=A>105&&B>62,mid=!big&&A>74&&B>30,nl=Math.floor((B-44)/(A>260?21:17));
+   out+=`<div class="t ${V[i].p}" data-i="${i}" style="left:${X}px;top:${Y}px;width:${Math.max(1,A-2)}px;height:${Math.max(1,B-2)}px;${A>260?'font-size:17px;':''}${big||mid?'':'padding:0'}">${big?`<b${A<150?' style="font-size:17px"':""}>${M(V[i].v)}</b>${nl>1?`<span style="-webkit-line-clamp:${nl}">${esc(V[i].o.replace(/^Empreitada de obras públicas para a /i,''))}</span>`:""}`:mid?M(V[i].v):''}</div>`}
+  if(cw>=ch){x+=th;cw-=th}else{y+=th;ch-=th}}
+ el.innerHTML=out}
+const mapRO=new ResizeObserver(draw);mapRO.observe($('map'));
+const tp=$('tip'),tt=e=>{const t=e.target.closest?.('[data-i],[data-t]');if(!t){tp.hidden=true;return}tp.textContent=t.dataset.i?tip(V[t.dataset.i]):t.dataset.t;tp.hidden=false;
+ tp.style.left=Math.max(6,Math.min(innerWidth-tp.offsetWidth-6,e.clientX+14))+'px';tp.style.top=(e.clientY+18+tp.offsetHeight>innerHeight?Math.max(6,e.clientY-tp.offsetHeight-12):e.clientY+18)+'px'};
+addEventListener('pointermove',tt);addEventListener('pointerdown',tt);addEventListener('scroll',()=>tp.hidden=true,{passive:true});
+// meses
+const ms=ml.map((m,i)=>{const l=R.filter(r=>+r.d.slice(5,7)===i+1),g=sum(l.filter(r=>r.v>1e6)),v=sum(l);return{m,l,g,v,r:v-g}}),mx=Math.max(...ms.map(m=>m.v));
+const gm=ms.filter(m=>m.g).map(m=>m.m),full={jan:'janeiro',fev:'fevereiro',mar:'março',abr:'abril',mai:'maio',jun:'junho',jul:'julho',ago:'agosto',set:'setembro',out:'outubro',nov:'novembro',dez:'dezembro'};
+$('mt').textContent=gm.length?`Os contratos acima de 1 M€ foram publicados em ${new Intl.ListFormat('pt-PT').format(gm.map(m=>full[m]))}`:'Valor publicado em cada mês';
+$('cols').innerHTML=ms.map(m=>`<div class="col" data-t="${full[m.m]}: ${m.l.length} contratos\n${eur(m.v,2)}"><div class="s"><span>${m.l.length?nf(m.v/1e6,2):'–'}</span>${m.g?`<i class="g" style="height:${m.g/mx*212}px"></i>`:''}${m.r?`<i class="r" style="height:${Math.max(1,m.r/mx*212)}px"></i>`:''}</div><em>${m.m}</em></div>`).join('');
+// procedimento
+const pg=group('p'),ad=pg.find(p=>p.n==='ad');$('pt').textContent=ad?`Os ajustes diretos são ${pc(ad.l.length/R.length)} dos contratos e ${pc(ad.v/T)} do valor`:'Procedimentos';
+$('duo').innerHTML=pg.map(p=>{const a=p.l.length/R.length,b=p.v/T,bar=(q,o,t)=>`<div><i class="${p.n}" style="width:${q*68}%;opacity:${o}"></i>${t}</div>`;return`<div><h3>${N[p.n]}</h3><div class="b2"><span>Contratos</span>${bar(a,.55,pc(a)+' ('+p.l.length+')')}<span>Valor</span>${bar(b,1,pc(b)+' ('+M(p.v)+')')}</div></div>`}).join('');
+const bars=(g,c)=>g.map(x=>`<div class="b" data-t="${esc(x.n)}\n${x.l.length} ${x.l.length>1?'contratos':'contrato'}, ${eur(x.v,2)}"><div><span>${esc(x.n)}</span><span>${M(x.v)}</span></div><i class="${c}" style="width:${x.v/g[0].v*100}%"></i></div>`).join('');
+const ag=group('a');$('at').textContent=`${ag[0].n.split(/ [-–] /)[0]} tem ${pc(ag[0].v/T)} do valor, em ${ag[0].l.length} contratos`;
+$('adj').innerHTML=bars(ag.slice(0,8),'r');$('tipo').innerHTML=bars(group('t').map(x=>({...x,n:x.n.replace(' / ',' + ')})),'r');
+const na=V.filter(r=>/\bnatal\b/i.test(r.o));$('nv').textContent=M(sum(na));$('nl').innerHTML=na.map(r=>`<li><b>${eur(r.v)}</b>${esc(r.o)}</li>`).join('')||'<li>Nenhum contrato</li>';
+// tabela
+$('filtro').insertAdjacentHTML('beforeend',Object.entries(N).map(([k,v])=>`<option value="${k}">${v}</option>`).join(''));
+let all=false;const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function tab(){const q=norm($('procurar').value.trim()),p=$('filtro').value,o=$('ordem').value;
+ let l=V.filter(r=>(!p||r.p===p)&&(!q||norm(r.o+' '+r.a+' '+r.id).includes(q)));if(o==='d')l=[...l].sort((a,b)=>b.d.localeCompare(a.d));
+ const s=all?l:l.slice(0,12);$('res').textContent=l.length?`${l.length} contratos, ${eur(sum(l),2)}`:'Nenhum contrato corresponde à procura.';
+ $('tb').innerHTML=s.map(r=>`<tr><td>${dt(r.d)}<td>${esc(r.o)}<br><span class="mut">ID ${esc(r.id)}${r.u?` · <a href="${esc(r.u)}">peças do procedimento</a>`:''}</span><td>${esc(r.a)}<td><i class="${r.p}"></i>${N[r.p]}<td>${eur(r.v,2)}</tr>`).join('');
+ $('mais').hidden=l.length<=12;$('mais').textContent=all?'Mostrar menos':`Mostrar os ${l.length}`}
+for(const i of['procurar','filtro','ordem'])$(i).addEventListener('input',tab);$('mais').addEventListener('click',()=>{all=!all;tab()});tab();
+const ds=R.map(r=>r.d).sort();
+$('cob').textContent=`Cobertura: contratos publicados entre ${dt(ds[0])} e ${dt(ds.at(-1))}.`+(D.falta.length?` Faltam aqui ${D.falta.length} contratos já lidos no Portal BASE até ${dt(D.base)}, que o ficheiro de dados abertos ainda não trazia: ${D.falta.join(', ')}.`:'')+' O preço contratual é o que consta do ficheiro e não equivale a despesa paga.';
+$('src').innerHTML=`Fonte: IMPIC, Portal BASE, <a href="https://dados.gov.pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026">Contratos Públicos em dados.gov.pt</a> (licença indicada: outra, domínio público). Adjudicante NIF 501158740, contratos de ${D.ano}, extração de ${dt(D.extraido)}.`;
+}</script>
+</body></html>
