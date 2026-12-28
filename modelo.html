@@ -154,11 +154,11 @@ let all=false;const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').to
 function tab(){const q=norm($('procurar').value.trim()),p=$('filtro').value,o=$('ordem').value;
  let l=V.filter(r=>(!p||r.p===p)&&(!q||norm(r.o+' '+r.a+' '+r.id).includes(q)));if(o==='d')l=[...l].sort((a,b)=>b.d.localeCompare(a.d));
  const s=all?l:l.slice(0,12);$('res').textContent=l.length?`${ct(l.length)}, ${eur(sum(l),2)}`:'Nenhum contrato corresponde à procura.';
- $('tb').innerHTML=s.map(r=>`<tr><td>${dt(r.d)}<td>${esc(r.o)}<br><span class="mut">ID ${esc(r.id)}${r.u?` · <a href="${esc(r.u)}">peças do procedimento</a>`:''}</span><td>${esc(r.a)}<td><i class="${r.p}"></i>${N[r.p]}<td>${eur(r.v,2)}</tr>`).join('');
+ $('tb').innerHTML=s.map(r=>`<tr><td>${dt(r.d)}<td>${esc(r.o)}<br><span class="mut">ID ${esc(r.id)}${r.u?` · <a href="${esc(r.u)}">peças do procedimento</a>`:''}${r.b?' · lido no Portal BASE, ainda não no ficheiro de dados abertos':''}</span><td>${esc(r.a)}<td><i class="${r.p}"></i>${N[r.p]}<td>${eur(r.v,2)}</tr>`).join('');
  $('mais').hidden=l.length<=12;$('mais').textContent=all?'Mostrar menos':`Mostrar os ${l.length}`}
 for(const i of['procurar','filtro','ordem'])$(i).addEventListener('input',tab);$('mais').addEventListener('click',()=>{all=!all;tab()});tab();
-const ds=R.map(r=>r.d).sort();
-$('cob').textContent=`Cobertura: contratos publicados entre ${dt(ds[0])} e ${dt(ds.at(-1))}.`+(D.falta.length?` Em falta, mas já lidos no Portal BASE até ${dt(D.base)}: ${ct(D.falta.length)} que o ficheiro de dados abertos ainda não trazia, com os IDs ${D.falta.join(', ')}.`:'')+' O preço contratual é o que consta do ficheiro e não equivale a despesa paga.';
-$('src').innerHTML=`Fonte: IMPIC, Portal BASE, <a href="${esc(D.fonte)}">Contratos Públicos em dados.gov.pt</a> (licença indicada: outra, domínio público). Adjudicante NIF 501158740, contratos de ${D.ano}, extração de ${dt(D.extraido)}.`;
+const ds=R.map(r=>r.d).sort(),rb=R.filter(r=>r.b);
+$('cob').textContent=`Cobertura: contratos publicados entre ${dt(ds[0])} e ${dt(ds.at(-1))}.`+(rb.length?` Os ${rb.length===1?'dados de 1 contrato foram lidos':`dados de ${rb.length} contratos foram lidos`} diretamente no Portal BASE, porque o ficheiro de dados abertos ainda não ${rb.length===1?'o':'os'} trazia (${eur(sum(rb),2)}); serão substituídos pelos do ficheiro quando este for atualizado.`:'')+(D.falta.length?` Em falta, mas já lidos no Portal BASE até ${dt(D.base)}: ${ct(D.falta.length)} que o ficheiro de dados abertos ainda não trazia, com os IDs ${D.falta.join(', ')}.`:'')+' O preço contratual é o que consta do ficheiro e não equivale a despesa paga.';
+$('src').innerHTML=`Fonte: IMPIC, Portal BASE, <a href="${esc(D.fonte)}">Contratos Públicos em dados.gov.pt</a> (licença indicada: outra, domínio público)${rb.length?', e, para os contratos mais recentes, o <a href="https://www.base.gov.pt/Base4/pt/pesquisa/?type=contratos&amp;adjudicante=501158740">Portal BASE</a>':''}. Adjudicante NIF 501158740, contratos de ${D.ano}, extração de ${dt(D.extraido)}.`;
 }</script>
 </body></html>

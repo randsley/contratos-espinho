@@ -20,8 +20,9 @@ GitHub Pages serve a pasta `/docs` do ramo `master`.
 
 ## Dados
 
-- Fonte: IMPIC, Portal BASE, [Contratos Públicos em dados.gov.pt](https://dados.gov.pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026). Licença indicada: outra (domínio público).
+- Fonte principal: IMPIC, Portal BASE, [Contratos Públicos em dados.gov.pt](https://dados.gov.pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026). Licença indicada: outra (domínio público).
 - Adjudicante: NIF 501158740. Período, data de extração e contratos em falta: `dados/AAAA/proveniencia.json`.
+- O ficheiro de dados abertos chega com semanas de atraso. Os contratos mais recentes são lidos diretamente no Portal BASE pela consulta semanal (coluna `Fonte`: `Portal BASE (Chrome)`), aparecem marcados na página e são substituídos pelos do ficheiro quando este os trouxer.
 - O preço contratual é o do ficheiro e não equivale a despesa paga.
 
 ## Tipo de letra

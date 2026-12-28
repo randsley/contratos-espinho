@@ -74,6 +74,7 @@ def dados_do_ano(a, L, todos):
         R.append(dict(d=x['Publicação'], id=x['ID BASE'], p=PROC[p], t=limpar(x['Tipo']), o=limpar(x['Objeto']).strip('"'),
                       a=limpar(x['Adjudicatário']), v=float(x['Preço contratual (€)'].replace(',', '.')),
                       u=x['Peças'] if x['Peças'].startswith('https://') else ''))
+        if x.get('Fonte', '').startswith('Portal BASE'): R[-1]['b'] = 1  # lido no Portal BASE, ainda nao no ficheiro de dados abertos
     E = ler_prov(a)
     return dict(ano=a, extraido=E['extraido'], base=E['ultima_leitura_base'], falta=[i for i in E['ids_lidos_no_base'] if i not in todos], fonte=E['conjunto'], r=R)
 
